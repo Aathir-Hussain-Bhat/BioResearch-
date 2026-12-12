@@ -1,6 +1,6 @@
 # BioResearch — Biomedical Literature Research Platform
 
-**Tagline:** *Discover Science. Understand Evidence.*
+ *Discover Science. Understand Evidence.*
 
 BioResearch is a standalone, responsive, installable Progressive Web App (PWA) for discovering biomedical publications, inspecting study metadata, comparing research papers side by side, classifying study designs transparently, and maintaining an offline-capable personal research library.
 
