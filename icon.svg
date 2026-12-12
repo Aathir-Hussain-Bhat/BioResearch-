@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BioResearch Icon">
+  <rect width="512" height="512" rx="108" fill="#10233E"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#0F766E" stroke-width="10" stroke-opacity="0.45"/>
+  <path d="M180 128c0 54 152 74 152 128s-152 74-152 128" fill="none" stroke="#2DD4BF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M332 128c0 54-152 74-152 128s152 74 152 128" fill="none" stroke="#60A5FA" stroke-width="26" stroke-linecap="round"/>
+  <line x1="196" y1="164" x2="316" y2="164" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+  <line x1="210" y1="256" x2="302" y2="256" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+  <line x1="196" y1="348" x2="316" y2="348" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="180" cy="128" r="16" fill="#2DD4BF"/>
+  <circle cx="332" cy="384" r="16" fill="#2DD4BF"/>
+  <circle cx="332" cy="128" r="16" fill="#60A5FA"/>
+  <circle cx="180" cy="384" r="16" fill="#60A5FA"/>
+</svg>
